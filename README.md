@@ -8,8 +8,8 @@
 
 - 🌐 主站地址：https://blw66.com
 - 🚪 备用入口：https://911bla.com
-- 🛰️ 免翻入口：https://911bb11.com
-- 📱 最新APP下载链接：https://www.lmjonikt.cc/
+- 🛰️ 免翻入口：https://911bb12.com
+- 📱 最新APP下载链接：https://www.mkdoiwvn.cc/
 
 ---
 
